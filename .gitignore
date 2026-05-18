@@ -1,0 +1,13 @@
+# Local OS / editor artifacts
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local agent settings — keep your personal settings out of the public template
+.claude/settings.local.json
+
+# Common per-user product directories — uncomment if you want this template
+# to encourage privacy by default
+# products/*/
+# !products/_template/
